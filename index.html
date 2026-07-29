@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Channel 7 — Transmission Log</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="console">
+  <div class="console-header">
+    <div class="station-id">
+      <div class="call-sign">CH-7 // FIELD LOG</div>
+      <div class="freq" id="freqLabel">146.520 MHz · simplex</div>
+    </div>
+    <div class="on-air" id="onAir">
+      <span class="on-air-dot"></span>
+      <span id="onAirLabel">STANDBY</span>
+    </div>
+  </div>
+
+  <div class="log" id="log">
+    <div class="log-empty" id="logEmpty">— NO TRAFFIC ON THIS CHANNEL —<br>key up to begin transmission</div>
+  </div>
+
+  <div class="transmit-bar">
+    <input
+      type="text"
+      id="messageInput"
+      placeholder="Type your transmission..."
+      maxlength="500"
+      autocomplete="off"
+    />
+    <button class="send-btn" id="sendBtn">Send ▲</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
